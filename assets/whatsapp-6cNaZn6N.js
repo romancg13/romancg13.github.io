@@ -1,0 +1,1 @@
+import{P as e,W as t}from"./index-kU1aNmbU.js";const s=e;function r(n){return`${t}?text=${encodeURIComponent(n)}`}function a(n){const o=r(n);window.open(o,"_blank","noopener,noreferrer")||(window.location.href=o)}export{s as W,r as b,a as o};
